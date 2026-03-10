@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>임재현 | 웹 명함</title>
+    <meta name="description" content="임재현 웹 명함 (연락처/소개)" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <section class="card" aria-label="웹 명함">
+        <header class="card__header">
+          <div class="avatar" aria-hidden="true">
+            <canvas id="face" width="320" height="320"></canvas>
+            <div class="avatar__glow"></div>
+          </div>
+
+          <div class="headline">
+            <p class="kicker">WEB CARD</p>
+            <h1 class="name">임재현</h1>
+            <p class="role">국립공주대학교 지리학과</p>
+            <p class="one-liner" id="oneLiner">지도를 좋아하고, 도시를 이해하는 사람.</p>
+          </div>
+        </header>
+
+        <div class="divider" role="separator" aria-hidden="true"></div>
+
+        <section class="info" aria-label="연락처">
+          <a class="info__row" href="mailto:123@gmail.com" aria-label="이메일 보내기">
+            <span class="info__icon" aria-hidden="true">✉</span>
+            <span class="info__label">Email</span>
+            <span class="info__value">123@gmail.com</span>
+          </a>
+          <a class="info__row" href="tel:+821039050661" aria-label="전화 걸기">
+            <span class="info__icon" aria-hidden="true">☎</span>
+            <span class="info__label">Phone</span>
+            <span class="info__value">010-3905-0661</span>
+          </a>
+        </section>
+
+        <footer class="card__footer">
+          <button class="btn" id="regen" type="button">얼굴 다시 그리기</button>
+          <button class="btn btn--ghost" id="copy" type="button">연락처 복사</button>
+        </footer>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
